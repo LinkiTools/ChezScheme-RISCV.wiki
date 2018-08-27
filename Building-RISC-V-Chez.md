@@ -11,5 +11,6 @@ At this point we should have a `a6le` folder with boot files and scheme binary.
 
 Then we call the cross compile `Makefile`:
 ```
+Chez/ $ cd s
 Chez/s $ make -f Mf-cross -m a6le -xm rv64le -Scheme "../a6le/bin/scheme -b  ../a6le/boot/a6le/scheme.boot -b ../a6le/boot/a6le/petite.boot"
 ```
