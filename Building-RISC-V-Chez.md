@@ -7,7 +7,7 @@ Assuming we are on Linux, 64bits:
 $ cd Chez
 Chez/ $ ./configure && make 
 ```
-At this point we should have a `a6le` folder with boot files and scheme binary.
+At this point we should have a `a6le` folder with boot files and scheme binary. If you want to build with OS threads support, pass `--threads` to `./configure` and then your folder should be `ta6le` - if building on a x86_64 linux based system.
 
 Then we call the cross compile `Makefile`:
 ```
